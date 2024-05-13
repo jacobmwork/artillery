@@ -20,4 +20,14 @@ tap.test('Run a test on AWS Lambda', async (t) => {
     output.stdout.indexOf('http.codes.200') > 0,
     'Should print http.codes.200'
   );
+
+  t.ok(
+    output.stdout.indexOf('csv_number_') > 0,
+    'Should print csv_number_ counters'
+  );
+
+  t.ok(
+    output.stdout.indexOf('csv_name_') > 0,
+    'Should print csv_name_ counters'
+  );
 });
