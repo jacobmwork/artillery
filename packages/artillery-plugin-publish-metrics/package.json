@@ -16,7 +16,7 @@
   "author": "",
   "license": "MPL-2.0",
   "dependencies": {
-    "@aws-sdk/client-cloudwatch": "^3.1136.0",
+    "@aws-sdk/client-cloudwatch": "^3.1189.0",
     "@opentelemetry/api": "^1.9.0",
     "@opentelemetry/context-async-hooks": "^2.11.0",
     "@opentelemetry/exporter-metrics-otlp-grpc": "^0.221.0",
