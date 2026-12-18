@@ -23,7 +23,7 @@
     "ajv": "^8.18.0",
     "artillery-plugin-fake-data": "*",
     "joi": "^17.6.0",
-    "joi-to-json": "^4.1.0",
+    "joi-to-json": "^5.0.6",
     "js-yaml": "^4.3.1",
     "ts-node": "^10.9.1",
     "typescript-json-schema": "^0.59.0"
